@@ -1,0 +1,12 @@
+# Go binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Mac / editor noise
+.DS_Store
+.vscode/
+.idea/
